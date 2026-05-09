@@ -2,7 +2,7 @@
 
 A high-performance, responsive landing page built with **React**, **Tailwind CSS v4**, and **Framer Motion**.
 
-[**Live Demo**](https://modern-landing-2026.vercel.app/)
+[**Live Demo**](https://modern-landing-react-js-2026.vercel.app/)
 
 ## ✨ Key Features
 * **Responsive Navbar**: Custom staggered animations with Framer Motion.
